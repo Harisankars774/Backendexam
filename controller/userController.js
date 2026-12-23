@@ -30,7 +30,7 @@ exports.registerController = async (req, res, next) => {
             data: {
                 username: newUser.username,
                 email: newUser.email
-            }
+            } 
         })
     }      
     catch (error) {
